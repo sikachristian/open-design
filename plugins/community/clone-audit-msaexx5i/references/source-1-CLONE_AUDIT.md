@@ -1,0 +1,357 @@
+# Clone Audit
+
+- Project: /Users/christiansika/Library/Application Support/Open Design/namespaces/release-stable/data/projects/85952a02-28f8-4fc3-beea-942a01bcdaf6
+- Scanned files: 62
+- Findings: 8278
+
+## 保真度硬伤（字体 / 图片 / 颜色）
+- 未发现
+
+## 追踪脚本 / 统计像素
+- .od-skills/web-clone-4db98698b8/SKILL.md:155 · Google Tag Manager · `googletagmanager`
+- assets/main.D5n-2soh.js:4 · Google Tag Manager · `googletagmanager`
+- assets/main.D5n-2soh.js:4 · Hotjar / Clarity · `clarity.ms`
+- mirror/mirror-manifest.json:165 · Google Tag Manager · `googletagmanager`
+- mirror/mirror-manifest.json:189 · Hotjar / Clarity · `clarity.ms`
+- mirror/mirror-manifest.json:195 · Hotjar / Clarity · `clarity.ms`
+- mirror/mirror-manifest.json:201 · Hotjar / Clarity · `clarity.ms`
+- mirror/mirror-manifest.json:207 · Hotjar / Clarity · `clarity.ms`
+- mirror/mirror-manifest.json:213 · Hotjar / Clarity · `clarity.ms`
+- mirror/mirror-manifest.json:219 · Hotjar / Clarity · `clarity.ms`
+- mirror/site/assets/main.D5n-2soh.js:4 · Google Tag Manager · `googletagmanager`
+- mirror/site/assets/main.D5n-2soh.js:4 · Hotjar / Clarity · `clarity.ms`
+- mirror/third-party.json:6 · Google Tag Manager · `googletagmanager`
+- mirror/third-party.json:9 · Hotjar / Clarity · `clarity.ms`
+- mirror/third-party.json:10 · Hotjar / Clarity · `clarity.ms`
+- mirror/third-party.json:11 · Hotjar / Clarity · `clarity.ms`
+- mirror/third-party.json:13 · Hotjar / Clarity · `clarity.ms`
+
+## 原站品牌残留
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- assets/css/ally.co/main.Dj5DoFqL-0024b54648.css:1 · brand residue: Ally · `ally`
+- 还有 7944 条未展开
+
+## 日文残留
+- 未发现
+
+## TODO / 占位内容
+- .od-skills/web-clone-4db98698b8/SKILL.md:265 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-4db98698b8/SKILL.md:280 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-4db98698b8/references/deliverables.md:137 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-4db98698b8/references/design-dna.md:41 · TODO / placeholder content · `TODO`
+
+## 外部依赖 / 外链风险
+- .od-skills/web-clone-4db98698b8/SKILL.md:64 · external URL · `https://raw.githubusercontent.com/`
+- .od-skills/web-clone-4db98698b8/SKILL.md:171 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-4db98698b8/SKILL.md:176 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-4db98698b8/SKILL.md:183 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-4db98698b8/references/design-dna.md:7 · external URL · `https://github.com/zanwei/design-dna`
+- .od-skills/web-clone-4db98698b8/references/effect-extraction.md:6 · external URL · `https://github.com/lixiaolin94/skills`
+- .od-skills/web-clone-4db98698b8/references/marbles-case.md:3 · external URL · `https://chiuhans111.github.io/marbles/`
+- .od-skills/web-clone-4db98698b8/references/static-mirror.md:38 · external URL · `https://use.typekit.net/`
+- .od-skills/web-clone-4db98698b8/references/static-mirror.md:49 · external URL · `https://use.typekit.net/`
+- .od-skills/web-clone-4db98698b8/references/static-mirror.md:51 · external URL · `https://use\.typekit\.net/`
+- assets/fonts/fonts.css:1 · external URL · `https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap`
+- assets/fonts/fonts.css:8 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb7GDoxxrvAnPhYGxksWEIeqTo29TfO-Q.woff2`
+- assets/fonts/fonts.css:17 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb7GDoxxrvAnPhYGxksWEseqTo29TfO-Q.woff2`
+- assets/fonts/fonts.css:26 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb7GDoxxrvAnPhYGxksWEweqTo29TfO-Q.woff2`
+- assets/fonts/fonts.css:35 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb7GDoxxrvAnPhYGxksWEAeqTo29TfO-Q.woff2`
+- assets/fonts/fonts.css:44 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb7GDoxxrvAnPhYGxksWEEeqTo29TfO-Q.woff2`
+- assets/fonts/fonts.css:53 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb7GDoxxrvAnPhYGxksWE8eqTo29Tc.woff2`
+- assets/fonts/fonts.css:62 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb9GDoxxrvAnPhYGxkkaE0Urhg0xTY.woff2`
+- assets/fonts/fonts.css:71 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb9GDoxxrvAnPhYGxktaE0Urhg0xTY.woff2`
+- assets/fonts/fonts.css:80 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb9GDoxxrvAnPhYGxkqaE0Urhg0xTY.woff2`
+- assets/fonts/fonts.css:89 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb9GDoxxrvAnPhYGxkmaE0Urhg0xTY.woff2`
+- assets/fonts/fonts.css:98 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb9GDoxxrvAnPhYGxknaE0Urhg0xTY.woff2`
+- assets/main.D5n-2soh.js:4 · external URL · `https://cdn.livechatinc.com/tracking.js',e.onerror=(`
+- assets/main.D5n-2soh.js:4 · external URL · `https://www.livechat.com/chat-with/${d}/','_blank'`
+- assets/main.D5n-2soh.js:4 · external URL · `https://api.ipinfo.io/lite/me',S='ally_user_location',C=1440*60*1e3,w='US';function`
+- assets/main.D5n-2soh.js:4 · external URL · `https://www.googletagmanager.com/gtag/js?id=${e}',document.head.appendChild(n`
+- assets/main.D5n-2soh.js:4 · external URL · `https://www.clarity.ms/tag/${e}';let`
+- assets/main.D5n-2soh.js:4 · external URL · `http://'`
+- assets/main.D5n-2soh.js:4 · external URL · `https://'`
+- index-original.html:10 · external URL · `https://ally.co/`
+- index-original.html:12 · external URL · `https://ally.co/`
+- index-original.html:15 · external URL · `https://ally.co/images/ally-og-home.jpg`
+- index-original.html:21 · external URL · `https://ally.co/`
+- index-original.html:24 · external URL · `https://ally.co/images/ally-og-home.jpg`
+- index-original.html:29 · external URL · `https://fonts.googleapis.com`
+- index-original.html:30 · external URL · `https://fonts.gstatic.com`
+- index-original.html:31 · external URL · `https://assets.calendly.com`
+- index-original.html:32 · external URL · `https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400..900;1,400..900&amp;display=swap`
+- index-original.html:35 · external URL · `https://schema.org`
+- index-original.html:38 · external URL · `https://ally.co`
+- index-original.html:39 · external URL · `https://ally.co/images/ally-logo-full-footer.svg`
+- index-original.html:57 · external URL · `https://www.linkedin.com/company/ally-group-inc/`
+- index.html:10 · external URL · `https://ally.co/`
+- index.html:12 · external URL · `https://ally.co/`
+- index.html:15 · external URL · `https://ally.co/images/ally-og-home.jpg`
+- index.html:21 · external URL · `https://ally.co/`
+- index.html:24 · external URL · `https://ally.co/images/ally-og-home.jpg`
+- index.html:27 · external URL · `https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400..900;1,400..900&amp;display=swap`
+- index.html:30 · external URL · `https://schema.org`
+- index.html:33 · external URL · `https://ally.co`
+- index.html:34 · external URL · `https://ally.co/images/ally-logo-full-footer.svg`
+- index.html:52 · external URL · `https://www.linkedin.com/company/ally-group-inc/`
+- mirror/mirror-manifest.json:3 · external URL · `https://ally.co/`
+- mirror/mirror-manifest.json:9 · external URL · `https://ally.co/assets/main.Dj5DoFqL.css`
+- mirror/mirror-manifest.json:15 · external URL · `https://ally.co/images/ally-michelle-headshot.avif`
+- mirror/mirror-manifest.json:21 · external URL · `https://ally.co/images/ally-logo-icon.svg`
+- mirror/mirror-manifest.json:27 · external URL · `https://ally.co/images/ally-icon-microsoft.svg`
+- mirror/mirror-manifest.json:33 · external URL · `https://ally.co/images/icons/ally-close-btn.svg`
+- mirror/mirror-manifest.json:39 · external URL · `https://ally.co/images/ally-icon-wafdbank.svg`
+- mirror/mirror-manifest.json:45 · external URL · `https://ally.co/images/ally-home-about-us-new.avif`
+- mirror/mirror-manifest.json:51 · external URL · `https://ally.co/images/ally-icon-instacart.svg`
+- mirror/mirror-manifest.json:57 · external URL · `https://ally.co/images/ally-icon-texasam.svg`
+- mirror/mirror-manifest.json:63 · external URL · `https://ally.co/images/ally-icon-georgiatech.svg`
+- mirror/mirror-manifest.json:69 · external URL · `https://ally.co/images/ally-icon-redhat.svg`
+- mirror/mirror-manifest.json:75 · external URL · `https://ally.co/images/ally-icon-ucla.svg`
+- mirror/mirror-manifest.json:81 · external URL · `https://ally.co/images/ally-logo-full-footer.svg`
+- mirror/mirror-manifest.json:87 · external URL · `https://ally.co/images/ally-footer-wcag-2.2.svg`
+- mirror/mirror-manifest.json:93 · external URL · `https://ally.co/images/ally-footer-iaap.svg`
+- mirror/mirror-manifest.json:99 · external URL · `https://ally.co/images/ally-home-hero.avif`
+- mirror/mirror-manifest.json:105 · external URL · `https://ally.co/assets/main.D5n-2soh.js`
+- mirror/mirror-manifest.json:111 · external URL · `https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap`
+- mirror/mirror-manifest.json:117 · external URL · `https://ally.co/images/icons/ally-radius-out-white.png`
+- mirror/mirror-manifest.json:123 · external URL · `https://ally.co/images/icons/ally-radius-out-left.png`
+- mirror/mirror-manifest.json:129 · external URL · `https://ally.co/images/ally-access-matters-intro.avif`
+- mirror/mirror-manifest.json:135 · external URL · `https://ally.co/assets/ABCDiatype-Medium.C0LNaMdy.woff2`
+- mirror/mirror-manifest.json:141 · external URL · `https://ally.co/assets/ABCDiatype-Regular.UTt5HOxS.woff2`
+- mirror/mirror-manifest.json:147 · external URL · `https://ally.co/assets/ABCDiatype-Bold.pIQbPo8o.woff2`
+- mirror/mirror-manifest.json:153 · external URL · `https://fonts.gstatic.com/s/vollkorn/v30/0yb9GDoxxrvAnPhYGxkpaE0Urhg0.woff2`
+- mirror/mirror-manifest.json:159 · external URL · `https://api.ipinfo.io/lite/me?token=c48d449451c070`
+- mirror/mirror-manifest.json:165 · external URL · `https://www.googletagmanager.com/gtag/js?id=G-D6GRBMEKQM`
+- mirror/mirror-manifest.json:171 · external URL · `https://analytics.google.com/g/collect?v=2&tid=G-D6GRBMEKQM&gtm=45je67t1v9236616355za200zd9236616355&_p=1785470614123&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AA`
+- mirror/mirror-manifest.json:177 · external URL · `https://stats.g.doubleclick.net/g/collect?v=2&ngs=1&ibt=1&tid=G-D6GRBMEKQM&cid=859926616.1785470614&gtm=45je67t1v9236616355za200zd9236616355&rcb=3&aip=1&dma=0&g`
+- mirror/mirror-manifest.json:183 · external URL · `https://ally.co/images/ally-statement-tab.avif`
+- mirror/mirror-manifest.json:189 · external URL · `https://www.clarity.ms/tag/utyr8k4qsi`
+- mirror/mirror-manifest.json:195 · external URL · `https://c.clarity.ms/c.gif`
+- mirror/mirror-manifest.json:201 · external URL · `https://scripts.clarity.ms/0.8.67/clarity.js`
+- mirror/mirror-manifest.json:207 · external URL · `https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=6E5623F002AF4DE180B5CD346ACDF92C&RedC=c.clarity.ms&MXFR=125D09138BED6E7B21091EB48FED6038`
+- mirror/mirror-manifest.json:213 · external URL · `https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=6E5623F002AF4DE180B5CD346ACDF92C&MUID=10C51B84E8CD64B13E1B0C23E96A6500`
+- mirror/mirror-manifest.json:219 · external URL · `https://f.clarity.ms/collect`
+- mirror/site/assets/main.D5n-2soh.js:4 · external URL · `https://cdn.livechatinc.com/tracking.js',e.onerror=(`
+- mirror/site/assets/main.D5n-2soh.js:4 · external URL · `https://www.livechat.com/chat-with/${d}/','_blank'`
+- mirror/site/assets/main.D5n-2soh.js:4 · external URL · `https://api.ipinfo.io/lite/me',S='ally_user_location',C=1440*60*1e3,w='US';function`
+- mirror/site/assets/main.D5n-2soh.js:4 · external URL · `https://www.googletagmanager.com/gtag/js?id=${e}',document.head.appendChild(n`
+- mirror/site/assets/main.D5n-2soh.js:4 · external URL · `https://www.clarity.ms/tag/${e}';let`
+- mirror/site/assets/main.D5n-2soh.js:4 · external URL · `http://'`
+- mirror/site/assets/main.D5n-2soh.js:4 · external URL · `https://'`
+- mirror/site/index.html:10 · external URL · `https://ally.co/`
+- mirror/site/index.html:12 · external URL · `https://ally.co/`
+- mirror/site/index.html:15 · external URL · `https://ally.co/images/ally-og-home.jpg`
+- mirror/site/index.html:21 · external URL · `https://ally.co/`
+- mirror/site/index.html:24 · external URL · `https://ally.co/images/ally-og-home.jpg`
+- mirror/site/index.html:29 · external URL · `https://fonts.googleapis.com`
+- mirror/site/index.html:30 · external URL · `https://fonts.gstatic.com`
+- mirror/site/index.html:31 · external URL · `https://assets.calendly.com`
+- mirror/site/index.html:32 · external URL · `https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400..900;1,400..900&amp;display=swap`
+- mirror/site/index.html:35 · external URL · `https://schema.org`
+- mirror/site/index.html:38 · external URL · `https://ally.co`
+- mirror/site/index.html:39 · external URL · `https://ally.co/images/ally-logo-full-footer.svg`
+- mirror/site/index.html:57 · external URL · `https://www.linkedin.com/company/ally-group-inc/`
+- mirror/third-party.json:16 · external URL · `https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap`
+- package-lock.json:16 · external URL · `https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz`
+- package-lock.json:31 · external URL · `https://registry.npmjs.org/playwright/-/playwright-1.62.1.tgz`
+- package-lock.json:50 · external URL · `https://registry.npmjs.org/playwright-core/-/playwright-core-1.62.1.tgz`
+
+## 结论
+- 需要处理上面的残留项后再声明可部署。
