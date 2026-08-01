@@ -1,0 +1,19 @@
+{
+  "candidateId": "fcb503a8-767a-4feb-8a0c-6dc3b7b0e178",
+  "projectId": "32868623-9bc6-488d-8aed-50b0ea6af75c",
+  "runId": "a2865083-14ef-467a-8996-d0aaf6d95a0a",
+  "conversationId": "acc48ceb-6d10-40e7-bbb2-ecaf8379a937",
+  "provenance": {
+    "summary": "Detected from creative-director-review.md after a successful run.",
+    "detectedAt": 1785549909849
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "creative-director-review.md",
+      "label": "creative-director-review.md",
+      "size": 9252,
+      "copied": true
+    }
+  ]
+}
