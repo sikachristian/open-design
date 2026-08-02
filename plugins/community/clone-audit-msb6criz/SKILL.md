@@ -1,0 +1,245 @@
+# Clone Audit
+
+- Project: /Users/christiansika/Library/Application Support/Open Design/namespaces/release-stable/data/projects/45534d02-e46c-458a-aac7-7091207f4967
+- Scanned files: 54
+- Findings: 438
+
+## 保真度硬伤（字体 / 图片 / 颜色）
+- 未发现
+
+## 追踪脚本 / 统计像素
+- .od-skills/web-clone-126fcab15b/SKILL.md:155 · Google Tag Manager · `googletagmanager`
+- assets/css/bachealthservice.com/fontawesome-3587ea2d0f.css:6 · Hotjar / Clarity · `hotjar`
+- assets/css/bachealthservice.com/fontawesome.min-e281984359.css:5 · Hotjar / Clarity · `hotjar`
+
+## 原站品牌残留
+- assets/fonts/fonts.css:1 · brand residue: BAC Health Services · `BAC Health Services`
+- index.html:9 · brand residue: BAC Health Services · `BAC HEALTH SERVICES`
+- index.html:224 · brand residue: BAC Health Services · `BAC Health Services`
+- index.html:255 · brand residue: BAC Health Services · `BAC Health Services`
+- index.html:953 · brand residue: BAC Health Services · `BAC Health Services`
+- index.html:1082 · brand residue: BAC Health Services · `BAC Health Services`
+- index.html:1314 · brand residue: BAC Health Services · `BAC Health Services`
+- index.html:1315 · brand residue: BAC Health Services · `BAC Health Services`
+- index.html:1315 · brand residue: BAC Health Services · `BAC Health Services`
+
+## 日文残留
+- 未发现
+
+## TODO / 占位内容
+- .od-skills/web-clone-126fcab15b/SKILL.md:265 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-126fcab15b/SKILL.md:280 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-126fcab15b/references/deliverables.md:137 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-126fcab15b/references/design-dna.md:41 · TODO / placeholder content · `TODO`
+- assets/css/bachealthservice.com/fontawesome-3587ea2d0f.css:6 · TODO / placeholder content · `todo`
+- assets/css/bachealthservice.com/fontawesome.min-e281984359.css:5 · TODO / placeholder content · `todo`
+
+## 外部依赖 / 外链风险
+- .od-skills/web-clone-126fcab15b/SKILL.md:64 · external URL · `https://raw.githubusercontent.com/`
+- .od-skills/web-clone-126fcab15b/SKILL.md:171 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-126fcab15b/SKILL.md:176 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-126fcab15b/SKILL.md:183 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-126fcab15b/references/design-dna.md:7 · external URL · `https://github.com/zanwei/design-dna`
+- .od-skills/web-clone-126fcab15b/references/effect-extraction.md:6 · external URL · `https://github.com/lixiaolin94/skills`
+- .od-skills/web-clone-126fcab15b/references/marbles-case.md:3 · external URL · `https://chiuhans111.github.io/marbles/`
+- .od-skills/web-clone-126fcab15b/references/static-mirror.md:38 · external URL · `https://use.typekit.net/`
+- .od-skills/web-clone-126fcab15b/references/static-mirror.md:49 · external URL · `https://use.typekit.net/`
+- .od-skills/web-clone-126fcab15b/references/static-mirror.md:51 · external URL · `https://use\.typekit\.net/`
+- assets/css/bachealthservice.com/animate-01231621e6.css:5 · external URL · `http://daneden.me/animate`
+- assets/css/bachealthservice.com/animate-01231621e6.css:96 · external URL · `https://github.com/nickpettit/glide`
+- assets/css/bachealthservice.com/animate-01231621e6.css:313 · external URL · `https://github.com/nickpettit/glide`
+- assets/css/bachealthservice.com/animate-01231621e6.css:2672 · external URL · `https://github.com/nickpettit/glide`
+- assets/css/bachealthservice.com/animate-01231621e6.css:2709 · external URL · `https://github.com/nickpettit/glide`
+- assets/css/bachealthservice.com/bootstrap.min-213f5189b2.css:2 · external URL · `https://getbootstrap.com/`
+- assets/css/bachealthservice.com/bootstrap.min-213f5189b2.css:5 · external URL · `https://github.com/twbs/bootstrap/blob/main/LICENSE`
+- assets/css/bachealthservice.com/brands.min-e70c26659b.css:2 · external URL · `https://fontawesome.com`
+- assets/css/bachealthservice.com/brands.min-e70c26659b.css:3 · external URL · `https://fontawesome.com/license/free`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:7 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpxgwjkbv1pqhv97lqx3f5o.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:16 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpxgwjkbv1pqhv97i8x3f5o.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:25 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpxgwjkbv1pqhv97iax3f5o.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:34 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpxgwjkbv1pqhv97iex3f5o.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:43 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpxgwjkbv1pqhv97mex3f5o.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:52 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpxgwjkbv1pqhv97lcx3f5o.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:61 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpxgwjkbv1pqhv97i0x3f5o.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:70 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpxgwjkbv1pqhv97imx3a.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:79 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlp_gwjkbv1pqhvp3iep2a.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:88 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlp_gwjkbv1pqhv03iep2a.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:97 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlp_gwjkbv1pqhv73iep2a.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:106 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlp_gwjkbv1pqhv63iep2a.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:115 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlp_gwjkbv1pqhu63iep2a.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:124 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlp_gwjkbv1pqhvm3iep2a.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:133 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlp_gwjkbv1pqhv23iep2a.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:142 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlp_gwjkbv1pqhv43ie.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:151 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpygwjkbv1pqhnd-zqh-wn3aq.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:160 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpygwjkbv1pqhnd-zqa-wn3aq.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:169 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpygwjkbv1pqhnd-zqv-wn3aq.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:178 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpygwjkbv1pqhnd-zqu-wn3aq.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:187 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpygwjkbv1pqhnd-zru-wn3aq.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:196 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpygwjkbv1pqhnd-zqi-wn3aq.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:205 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpygwjkbv1pqhnd-zqy-wn3aq.woff2`
+- assets/css/bachealthservice.com/cardo-882fd1604b.css:214 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/cardo-wlpygwjkbv1pqhnd-zqw-wm.woff2`
+- assets/css/bachealthservice.com/fontawesome-3587ea2d0f.css:2 · external URL · `https://fontawesome.com`
+- assets/css/bachealthservice.com/fontawesome-3587ea2d0f.css:3 · external URL · `https://fontawesome.com/license`
+- assets/css/bachealthservice.com/fontawesome.min-e281984359.css:2 · external URL · `https://fontawesome.com`
+- assets/css/bachealthservice.com/fontawesome.min-e281984359.css:3 · external URL · `https://fontawesome.com/license/free`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:7 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:16 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:25 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:34 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:43 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:52 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:61 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:70 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:79 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:88 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:97 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:106 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:115 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:124 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:133 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:142 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:151 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:160 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:169 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:178 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:187 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:196 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:205 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:214 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:223 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:232 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:241 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:250 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:259 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:268 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:277 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:286 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:295 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:304 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:313 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:322 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:331 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:340 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:349 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:358 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:367 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:376 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:385 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:394 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:403 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:412 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:421 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:430 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:439 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:448 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:457 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:466 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:475 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:484 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:493 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:502 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:511 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:520 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:529 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:538 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:547 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:556 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:565 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:574 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:583 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:592 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:601 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:610 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:619 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:628 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:637 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:646 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:655 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:664 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:673 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:682 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:691 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:700 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:709 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:718 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:727 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:736 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:745 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:754 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:763 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:772 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:781 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:790 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:799 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:808 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:817 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:826 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:835 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:844 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:853 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:862 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:871 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:880 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:889 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:898 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:907 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:916 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:925 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:934 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:943 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:952 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:961 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:970 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:979 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:988 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:997 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1006 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1015 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1024 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1033 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1042 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1051 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1060 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1069 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1078 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1087 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1096 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1105 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1114 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1123 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2`
+- assets/css/bachealthservice.com/inter-cb8aed9bac.css:1132 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2`
+- assets/css/bachealthservice.com/meanmenu.min-93bc09477f.css:6 · external URL · `http://www.meanthemes.com/plugins/meanmenu/`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:7 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftjwacfw6zh4dthxcyms1lppc8i_b0juu057p-xejzj11l4.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:16 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftjwacfw6zh4dthxcyms1lppc8i_b0juu057p-xej9j11l4.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:25 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftjwacfw6zh4dthxcyms1lppc8i_b0juu057p-xejrj11l4.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:34 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftjwacfw6zh4dthxcyms1lppc8i_b0juu057p-xejvj11l4.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:43 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftjwacfw6zh4dthxcyms1lppc8i_b0juu057p-xejtj1w.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:52 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8dayxj8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:61 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8dayxa8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:70 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8dayxl8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:79 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8dayxk8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:88 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8dayxe8mq.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:97 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p95aoxj8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:106 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p95aoxa8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:115 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p95aoxl8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:124 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p95aoxk8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:133 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p95aoxe8mq.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:142 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mfthwacfw6zh4dthxcyms1lppc8i_b0juu057pffijl70w.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:151 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mfthwacfw6zh4dthxcyms1lppc8i_b0juu057pfwijl70w.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:160 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mfthwacfw6zh4dthxcyms1lppc8i_b0juu057pfdijl70w.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:169 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mfthwacfw6zh4dthxcyms1lppc8i_b0juu057pfcijl70w.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:178 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mfthwacfw6zh4dthxcyms1lppc8i_b0juu057pfsijk.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:187 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8ha4xj8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:196 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8ha4xa8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:205 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8ha4xl8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:214 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8ha4xk8mrbkw.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:223 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8ha4xe8mq.woff2`
+- assets/css/bachealthservice.com/montserratalternates-7784521ffa.css:232 · external URL · `http://bachealthservice.com/wp-content/uploads/elementor/google-fonts/fonts/montserratalternates-mftkwacfw6zh4dthxcyms1lppc8i_b0juu057p8nbixj8mrbkw.woff2`
+- 还有 220 条未展开
+
+## 结论
+- 需要处理上面的残留项后再声明可部署。
+
+## Provenance
+
+Formalized by Open Design from candidate 680a69a4-d547-48d2-aac6-2f772d336559.
